@@ -37,7 +37,7 @@ Tamamlanan ana basliklar:
 ## Kalan Eksikler
 
 1. Fiziksel iPhone test edilmeli.
-2. App Store icin gercek Support URL ve Privacy Policy URL hazirlanmali.
+2. App Store icin GitHub Pages Support URL ve Privacy Policy URL hazirlandi; Pages yayini kontrol edilmeli.
 3. App Store screenshot seti hazirlanmali.
 4. App Store Connect gizlilik formunda `Data Not Collected / Keine Daten erfasst` secilmeli.
 5. Gonderimden once Generic iOS Device ile Archive build alinmali.

@@ -36,13 +36,13 @@ Funktionen:
 WerkRechner ist für Nutzer gemacht, die einen schnellen und verlässlichen Rechner wollen, der sich nach deutschem Alltag anfühlt.
 
 ## Keywords
-rechner,mwst,mehrwertsteuer,netto,brutto,skonto,rabatt,marge,aufschlag,einheiten,wissenschaftlich,handwerk
+mwst,mehrwertsteuer,netto,brutto,skonto,rabatt,marge,aufschlag,einheiten,handwerk,technik
 
 ## Support URL
-https://example.com/werkrechner/support
+https://terapotikare.github.io/WerkRechner/support.html
 
 ## Privacy Policy URL
-https://example.com/werkrechner/privacy
+https://terapotikare.github.io/WerkRechner/privacy.html
 
 ## Datenschutz-Kurzfassung
 WerkRechner sammelt keine personenbezogenen Daten, nutzt kein Tracking und funktioniert offline. Berechnungsverlauf wird nur lokal auf dem Gerät gespeichert.

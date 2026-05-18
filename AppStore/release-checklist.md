@@ -16,7 +16,7 @@
 ## Vor App Store Upload
 - Apple Developer Team und Signing-Zertifikate in Xcode prüfen
 - App Store Connect Eintrag für `WerkRechner` erstellen
-- Platzhalter für Support-URL und Datenschutz-URL durch echte, gehostete Seiten ersetzen
+- Support-URL und Datenschutz-URL über GitHub Pages prüfen
 - Screenshots für iPhone 6,9", iPhone 6,5"/6,7" falls erforderlich, und iPad bei aktivem iPad-Support hochladen
 - App Privacy Fragebogen als „Keine Daten erfasst“ ausfüllen
 - Required Reason API: UserDefaults nur für lokalen Verlauf angeben
